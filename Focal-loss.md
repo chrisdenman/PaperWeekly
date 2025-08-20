@@ -172,7 +172,7 @@ In contrast to RPN [28], our object classification subnet is deeper, uses only 3
 
 ### 4.1. Inference and Training 推理和训练
 
-**Inference**: RetinaNet forms a single FCN comprised of a ResNet-FPN backbone, a classification subnet, and a box regression subnet, see Figure 3. As such, inference involves simply forwarding an image through the network. To improve speed, we only decode box predictions from at most 1k top-scoring predictions per FPN level, after thresholding detector confidence at 0.05. The top predictions from all levels are merged and non-maximum suppression with a threshold of 0.5 is applied to yield the final detections.
+**Inference**: RetinaNet forms a single FCN composed of a ResNet-FPN backbone, a classification subnet, and a box regression subnet, see Figure 3. As such, inference involves simply forwarding an image through the network. To improve speed, we only decode box predictions from at most 1k top-scoring predictions per FPN level, after thresholding detector confidence at 0.05. The top predictions from all levels are merged and non-maximum suppression with a threshold of 0.5 is applied to yield the final detections.
 
 **推理**：RetinaNet形成一个单独的FCN，包含一个ResNet-FPN骨干网络，分类子网络，以及框回归子网络，见图3所示。这样，推理的问题就只是使一幅图像前向经过这个网络。为改进速度，我们在每个FPN层上只对排名前1k的预测解码其边界框预测，检测器上的置信度阈值为0.05。所有层次上的最高预测都合并到一起，然后使用阈值为0.5的NMS，以产生最终的预测。
 

@@ -39,7 +39,7 @@ In this section we describe the GPU architecture we simulated, provide an overvi
 
 ### 2.1. Baseline Architecture
 
-Figure 1(a) shows an overview of the system we simulated. The applications evaluated in this paper were written using CUDA [29,33]. In the CUDA programming model, the GPU is treated as a co-processor onto which an application running on a CPU can launch a massively parallel compute kernel. The kernel is comprised of a grid of scalar threads. Each thread is given an unique identifier which can be used to help divide up work among the threads. Within a grid, threads are grouped into blocks, which are also referred to as cooperative thread arrays (CTAs) [22]. Within a single CTA threads have access to a common fast memory called the shared memory and can, if desired, perform barrier synchronizations.
+Figure 1(a) shows an overview of the system we simulated. The applications evaluated in this paper were written using CUDA [29,33]. In the CUDA programming model, the GPU is treated as a co-processor onto which an application running on a CPU can launch a massively parallel compute kernel. The kernel is comprises a grid of scalar threads. Each thread is given an unique identifier which can be used to help divide up work among the threads. Within a grid, threads are grouped into blocks, which are also referred to as cooperative thread arrays (CTAs) [22]. Within a single CTA threads have access to a common fast memory called the shared memory and can, if desired, perform barrier synchronizations.
 
 图1a展示了仿真的系统的概览。本文评估的应用是使用CUDA写的。在CUDA编程模型中，GPU被当作一个协处理器对待，在CPU中运行的一个应用，可以在GPU上启动大量并行的计算核。核是由标量线程网格组成。每个线程都有唯一的标志符，可以用于帮助将很多工作分割到线程中。在一个网格中，很多线程组成blocks，也称为CTA。在一个CTA中的线程，可以访问共同的快速存储，称为共享存储，这是可以进行barrier synchronization的。
 

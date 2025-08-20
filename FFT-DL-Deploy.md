@@ -40,7 +40,7 @@ In this section, we introduce basic concepts of deep neural networks (DNNs), Fas
 
 ### 3.1. Deep Neural Networks
 
-Deep neural networks (DNNs) are distinguished from other types of neural networks by their depth and have dramatically improved the state-of-the-art in speech recognition, object detection, etc. Some commonly adopted DNN models include deep convolutional neural networks, deep belief networks, and recurrent neural networks. Despite the various network topologies targeting for different applications, these DNN models comprise of multiple functional layers with some commonly used structures. Following are the most commonly used layer structures in the state-of-the-art DNN models:
+Deep neural networks (DNNs) are distinguished from other types of neural networks by their depth and have dramatically improved the state-of-the-art in speech recognition, object detection, etc. Some commonly adopted DNN models include deep convolutional neural networks, deep belief networks, and recurrent neural networks. Despite the various network topologies targeting for different applications, these DNN models comprise multiple functional layers with some commonly used structures. Following are the most commonly used layer structures in the state-of-the-art DNN models:
 
 DNNs以其深度并显著改进了语音识别，目标检测等的性能而区别于其他神经网络类型。一些广泛采用的DNN模型包括，DCNN，深度置信网络，RNN。尽管对各种应用有各种网络拓扑，这些DNN模型包含多个功能层，有一些常用的结构。下面是最常用的层的结构：
 
@@ -148,7 +148,7 @@ In this section, we provide detailed explanation of our software implementation,
 
 本节中，我们给出了软件实现、试验设置的详细解释，并将提出的推理框架在各种带有嵌入式处理的基于Android的平台和各种数据集上进行评估。软件实现的目的是，展现嵌入式系统在运行DNNs的实时应用的潜力。
 
-The software implementation of proposed inference framework for Android-based platforms is comprised of four high-level modules. The first module is responsible for constructing the network architecture. The second module reads a file that contains trained weights and biases. The third module loads test data that consists of input features and predefined classification labels, and finally, the fourth module performs inference for predicting labels. Fig. 4 depicts these high-level building blocks of the software implementation, along with their interactions. It should be noted that the test data may be loaded from a file, camera, etc.
+The software implementation of proposed inference framework for Android-based platforms is composed of four high-level modules. The first module is responsible for constructing the network architecture. The second module reads a file that contains trained weights and biases. The third module loads test data that consists of input features and predefined classification labels, and finally, the fourth module performs inference for predicting labels. Fig. 4 depicts these high-level building blocks of the software implementation, along with their interactions. It should be noted that the test data may be loaded from a file, camera, etc.
 
 提出的推理框架的软件实现，是在基于Android的平台上的，由四个高层模块组成。第一个模块负责构建网络架构，第二个模块读取训练好的权重和偏置文件，第三个模块载入测试数据，由输入特征和预定义的分类标签组成，最后，第四个模块进行推理，得到预测的标签。图4展示了软件实现的高层组成模块，与其相互作用一起。应当指出，测试数据可能是从文件或相机中等载入的。
 
@@ -176,7 +176,7 @@ MNIST dataset [29] is a handwritten digits dataset which includes 28×28 greysca
 
 MNIST数据集是手写数字数据集，包含28x28的灰度图，60000幅训练图像，10000幅测试图像。MNIST数据集中的原始图像使用双线性变换来改变大小，这种变换在训练和测试时都进行使用。各种神经网络架构都在每个数据集上进行了探索，其中一些试验在本文中给出。
 
-For the MNIST dataset, two different neural network architectures are evaluated. In the first architecture (Arch. 1), the input layer consists of 256 neurons that represent the resized MNIST images. The next two layers comprise of 128 neurons each and are based on block-circulant matrix based FC layers. Finally, the last layer is a softmax layer that consists of 10 neurons representing the ten possible predictions for the digits. The second architecture (Arch. 2) has 121 neurons in the input layer, 64 neurons in the two hidden layers, and similar to Arch. 1, a softmax layer as the output layer. Table II summarizes the runtime of each round of inference process using these architectures and on various mobile platforms.
+For the MNIST dataset, two different neural network architectures are evaluated. In the first architecture (Arch. 1), the input layer consists of 256 neurons that represent the resized MNIST images. The next two layers comprise 128 neurons each and are based on block-circulant matrix based FC layers. Finally, the last layer is a softmax layer that consists of 10 neurons representing the ten possible predictions for the digits. The second architecture (Arch. 2) has 121 neurons in the input layer, 64 neurons in the two hidden layers, and similar to Arch. 1, a softmax layer as the output layer. Table II summarizes the runtime of each round of inference process using these architectures and on various mobile platforms.
 
 对于MNIST数据集，评估了两种不同的神经网络架构。在第一个架构中(Arch.1)，输入层包含256个神经元，表示变化了大小的MNIST图像，下面两个层每个包含128个神经元，是基于分块循环矩阵的FC层，最后一层是softmax层，包含10个神经元，表示10个可能的数字预测。第二个架构(Arch.2)在输入层包含121个神经元，在两个隐含层中包含64个神经元，与Arch.1类似，输出层为softmax层。表2总结了每轮推理过程的运行时间总结，使用了这两种架构，在各种移动平台上进行了实现。
 

@@ -14,7 +14,7 @@ In serial processing, the total execution time of a program can be broken up int
 
 在顺序处理中，一个程序的总计执行时间，可以分解为单条指令的执行时间之和。对比起来，在并发处理中，单条指令的执行时间可能会重叠，加起来就不是总计执行时间了。为处理这个问题，就需要使用其他的概念了，比如延迟，吞吐量和并发，而不是执行时间了。
 
-Consider a generic concurrent activity, such as shown in Figure 3.1. It is comprised of a number of items, which can be instructions, memory transactions, warps, etc. Each item is defined with two numbers: its start time, and its end time. Separately given is the time interval during which the activity occurs, which is between cycle 0 and cycle 10 in this case. To characterize the entire process, we may use the following aggregate metrics.
+Consider a generic concurrent activity, such as shown in Figure 3.1. It is composed of a number of items, which can be instructions, memory transactions, warps, etc. Each item is defined with two numbers: its start time, and its end time. Separately given is the time interval during which the activity occurs, which is between cycle 0 and cycle 10 in this case. To characterize the entire process, we may use the following aggregate metrics.
 
 考虑一个通用的并发行为，如图3.1所示。它由数个items组成，可以是指令，内存事务，warps，等等。每个item由两个数定义：其起始时间，和结束时间。同时还给出了这些行为发生的时间间隔，在这个情况中，是在周期0和周期10之间。为刻画整个过程，我们可以使用下列的总计的度量。
 

@@ -580,7 +580,7 @@ PixelLink [20] | 85.5 | 82.0 | 83.7 | 3.0
 
 - ICDAR 2017 RCTW
 
-In ICDAR2017 Competition on Reading Chinese Text in the Wild [125], Shi et al. propose a new dataset, called CTW-12K, which mainly consists of Chinese. It is comprised of 12, 263 images in total, among which 8, 034 are for training and 4, 229 are for testing. Text instances are annotated with parallelograms. It’s the first large scale Chinese dataset, and was also the largest published one by then.
+In ICDAR2017 Competition on Reading Chinese Text in the Wild [125], Shi et al. propose a new dataset, called CTW-12K, which mainly consists of Chinese. It is composed of 12, 263 images in total, among which 8, 034 are for training and 4, 229 are for testing. Text instances are annotated with parallelograms. It’s the first large scale Chinese dataset, and was also the largest published one by then.
 
 在ICDAR2017的阅读自然环境下的中文文本竞赛[125]上，Shi等提出了一个新的数据集，称为CTW-12K，主要包括中文文本，共计包括12263幅图像，8034幅进行训练，4339幅进行测试。文本实例用平行四边形标注。这是第一个大型中文文本数据集，那时也是最大的一个。
 
